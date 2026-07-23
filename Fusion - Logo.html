@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>fusion.repair — Logo</title>
+<style>
+:root { --ink:#0f1729; --muted:#5a6781; --border:#dde3ec; --bg:#f5f7fa; --navy:#111a2e; --khaki:#c6b088; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ebrima,'Segoe UI',system-ui,sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: #2563eb; } a:hover { color: #1d4ed8; }
+.page { max-width: 880px; margin: 0 auto; padding: 48px 28px 80px; }
+h1 { font-size: 15px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
+h2 { font-size: 14px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted); margin: 44px 0 14px; }
+p { font-size: 14.5px; line-height: 1.65; margin: 8px 0; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 14px; }
+.hero { display: flex; align-items: center; justify-content: center; padding: 64px 24px; }
+.hero svg { width: min(560px, 100%); height: auto; }
+.wm { font-weight: 400; letter-spacing: 0; line-height: 1; white-space: nowrap; }
+.wm i, .wm em { font-style: normal; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.spot { border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 42px 20px; font-size: 34px; }
+.spot.navy { background: var(--navy); }
+.spot.khaki { background: var(--khaki); background-image:
+  repeating-linear-gradient(63deg, rgba(255,255,255,.09) 0 1px, transparent 1px 3px),
+  repeating-linear-gradient(-27deg, rgba(94,74,44,.10) 0 1px, transparent 1px 3px); }
+.spot .cap { display: block; text-align: center; }
+.lbl { display: block; text-align: center; font-size: 11.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-top: 10px; }
+.sw { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.sw .s { padding: 0; overflow: hidden; }
+.sw .chip { height: 84px; }
+.sw .meta { padding: 12px 14px; font-size: 12.5px; line-height: 1.5; }
+.sw .meta b { display: block; font-size: 13.5px; }
+.sw .meta span { color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+td { padding: 9px 12px; border-top: 1px solid var(--border); vertical-align: top; }
+td:first-child { width: 190px; font-weight: 700; white-space: nowrap; }
+tr:first-child td { border-top: none; }
+code { background: #eef2f7; border-radius: 5px; padding: 1px 6px; font-size: 12.5px; font-family: Consolas, monospace; }
+.dont { columns: 2; gap: 28px; font-size: 13.5px; color: var(--muted); margin: 6px 0 0; padding-left: 18px; }
+.dont li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>fusion.repair — Logo</h1>
+
+<div class="card hero">
+<svg viewBox="0 0 1120 200" role="img" aria-label="fusion.repair"><text x="0" y="156" font-family="Ebrima,'Segoe UI',system-ui,sans-serif" font-size="176" font-weight="400"><tspan fill="#3A3A3C">fusion</tspan><tspan fill="#ED2224">.</tspan><tspan fill="#C6C6C8">repair</tspan></text></svg>
+</div>
+
+<h2>Description</h2>
+<p>The logo is a pure text wordmark built from the company domain: <b>fusion</b><span style="color:#ED2224">.</span><span style="color:#8b8b8e">repair</span>. One typeface, one size, one case — the hierarchy is created by color alone: dark “fusion” is the name, light “repair” is the category, and the red dot between them is the single color accent that binds the “domain” together.</p>
+<p>The typeface is <b>Ebrima Regular</b> (metrically identical to Segoe UI): a humanist sans with round, open forms. Strictly regular weight (400), never bold, all lowercase, natural tracking. No graphic elements other than the dot — the mark works as plain text in any line of the interface.</p>
+
+<h2>Colors</h2>
+<div class="sw">
+<div class="card s"><div class="chip" style="background:#3A3A3C"></div><div class="meta"><b>Charcoal</b><span>#3A3A3C · “fusion”</span></div></div>
+<div class="card s"><div class="chip" style="background:#ED2224"></div><div class="meta"><b>Signal Red</b><span>#ED2224 · the dot</span></div></div>
+<div class="card s"><div class="chip" style="background:#C6C6C8"></div><div class="meta"><b>Silver</b><span>#C6C6C8 · “repair”</span></div></div>
+</div>
+
+<h2>On dark & brand backgrounds</h2>
+<p>The red dot never changes. The words adapt to the background for contrast:</p>
+<div class="grid2">
+<div>
+<div class="spot navy"><span class="cap wm"><span style="color:#fff">fusion</span><i style="color:#ED2224">.</i><em style="color:#9AA9C2">repair</em></span></div>
+<span class="lbl">Navy #111A2E — fusion #FFFFFF · repair #9AA9C2</span>
+</div>
+<div>
+<div class="spot khaki"><span class="cap wm"><span style="color:#515F69">fusion</span><i style="color:#ED2224">.</i><em style="color:#F3ECDB">repair</em></span></div>
+<span class="lbl">Khaki #C6B088 — fusion #515F69 · repair #F3ECDB</span>
+</div>
+</div>
+
+<h2>Rules</h2>
+<div class="card" style="overflow:hidden">
+<table>
+<tr><td>Construction</td><td><code>fusion</code> + <code>.</code> + <code>repair</code> — joined, no spaces, all lowercase</td></tr>
+<tr><td>Typeface</td><td>Ebrima Regular 400; fallback: <code>'Segoe UI', system-ui, sans-serif</code></td></tr>
+<tr><td>Tracking</td><td>0 (natural); never adjust letter-spacing</td></tr>
+<tr><td>Single size</td><td>both words and the dot share one font-size; the dot is never enlarged</td></tr>
+<tr><td>Clear space</td><td>on all sides — the height of the logo’s lowercase “n”</td></tr>
+<tr><td>Minimum size</td><td>16 px text height inside UI; 24 px as a standalone mark</td></tr>
+<tr><td>HTML</td><td><code>&lt;span class="wm"&gt;&lt;b&gt;fusion&lt;/b&gt;&lt;i&gt;.&lt;/i&gt;&lt;em&gt;repair&lt;/em&gt;&lt;/span&gt;</code></td></tr>
+<tr><td>Files</td><td><code>assets/fusion-logo.svg</code> (light bg) · <code>assets/fusion-logo-dark.svg</code> (dark bg)</td></tr>
+</table>
+</div>
+
+<h2>Don’t</h2>
+<ul class="dont">
+<li>make “fusion” bold or change the weight</li>
+<li>capitalize, use uppercase, or add spaces</li>
+<li>recolor or remove the dot</li>
+<li>tighten tracking, slant, add shadows or gradients</li>
+<li>recolor the words outside the approved bg/color pairs</li>
+<li>place the mark on busy photos without a backing layer</li>
+</ul>
+
+</div>
+</body>
+</html>
